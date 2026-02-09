@@ -1,0 +1,151 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/******************* fonts *****************/
+
+/******************* farver ****************/
+
+.color1 {
+  color: #845ec2;
+}
+
+.color2 {
+  color: #d65db1;
+}
+
+.color3 {
+  color: #ff6f91;
+}
+
+.color4 {
+  color: #ff9671;
+}
+
+.color5 {
+  color: #ffc75f;
+}
+
+.color6 {
+  color: #f9f871;
+}
+
+h1 {
+  color: #845ec2;
+
+  margin-block: 2rem 1rem;
+}
+p {
+  margin-block: 1rem 2rem;
+}
+
+h2 {
+  color: 2rem 0.8rem;
+}
+
+main {
+  margin-left: 1.5rem;
+  margin-right: 1.5rem;
+}
+
+.galleri {
+  background-color: #f9f871;
+}
+
+.overskrift4 {
+  color: #ff9671;
+}
+
+.computere {
+  background-color: #ff6f91;
+}
+
+.min_computer {
+  background-color: #ff9671;
+}
+
+.min_computer {
+  color: #f9f871;
+}
+.komponenter {
+  background-color: #845ec2;
+}
+
+h1 {
+  font-family: "Gravitas One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.computere {
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  margin-top: 6rem;
+}
+h2 {
+  margin-top: 3rem;
+  margin-bottom: 0, 7rem;
+}
+
+.køl {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.billed1 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.billed2 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.billed3 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.billed4 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.billed5 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.billed6 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.oldpc {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.dummyi {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
